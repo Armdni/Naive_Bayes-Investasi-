@@ -77,6 +77,7 @@ train_df = pd.DataFrame(
 # =====================================================
 
 testing_rows = [
+    ["Paruh Baya", "Menikah", "Rendah", "Tidak", "???"],
     ["Muda", "Lajang", "Tinggi", "Ya", "???"],
     ["Muda", "Lajang", "Tinggi", "Tidak", "???"],
     ["Muda", "Lajang", "Sedang", "Ya", "Tidak"],
